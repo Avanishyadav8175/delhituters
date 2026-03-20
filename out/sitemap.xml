@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <!-- Homepage -->
+  <url>
+    <loc>https://delhitutors.com/</loc>
+    <lastmod>2026-02-14</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://delhitutors.com/" />
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://delhitutors.com/" />
+  </url>
+  
+  <!-- About Page -->
+  <url>
+    <loc>https://delhitutors.com/about/</loc>
+    <lastmod>2026-02-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://delhitutors.com/about/" />
+  </url>
+  
+  <!-- Blog Index -->
+  <url>
+    <loc>https://delhitutors.com/blog/</loc>
+    <lastmod>2026-02-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://delhitutors.com/blog/" />
+  </url>
+  
+  <!-- Contact Page -->
+  <url>
+    <loc>https://delhitutors.com/contact/</loc>
+    <lastmod>2026-02-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://delhitutors.com/contact/" />
+  </url>
+  
+  <!-- Blog Posts -->
+  <url>
+    <loc>https://delhitutors.com/blog/how-to-find-best-tutor-in-delhi/</loc>
+    <lastmod>2026-02-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://delhitutors.com/blog-images/best-tutor-delhi.jpg</image:loc>
+      <image:title>How to Find Best Tutor in Delhi</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://delhitutors.com/blog/online-vs-offline-tutoring-which-is-better/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://delhitutors.com/blog/iit-jee-preparation-tips-2024/</loc>
+    <lastmod>2026-02-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://delhitutors.com/blog/neet-biology-preparation-guide/</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://delhitutors.com/blog/class-10-board-exam-preparation-tips/</loc>
+    <lastmod>2026-02-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://delhitutors.com/blog/benefits-of-personalized-learning/</loc>
+    <lastmod>2026-01-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://delhitutors.com/blog/choosing-right-stream-after-class-10/</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://delhitutors.com/blog/importance-of-regular-practice-in-mathematics/</loc>
+    <lastmod>2026-01-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://delhitutors.com/blog/effective-study-techniques-for-better-grades/</loc>
+    <lastmod>2026-01-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://delhitutors.com/blog/parent-guide-supporting-child-education/</loc>
+    <lastmod>2026-01-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+</urlset>
